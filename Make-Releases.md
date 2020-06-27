@@ -1,1 +1,1 @@
-Welcome to the Neroxis-Map-Generator wiki!
+Use [this](https://jsfiddle.net/fzyw0nu6/2/) site.
