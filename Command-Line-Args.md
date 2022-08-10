@@ -1,3 +1,4 @@
+```
 map-gen usage:
 --help                 produce help message
 --styles               list styles
@@ -25,3 +26,4 @@ map-gen usage:
 --visualize            optional, turn on visualization for all masks
 --num-to-gen           optional, number of maps to generate
 --preview-path         optional, path to dump previews to
+```
